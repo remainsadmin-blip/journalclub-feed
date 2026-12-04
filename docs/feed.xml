@@ -5,7 +5,8 @@
 <link>https://journalclub.io/episodes</link>
 <description>Papers chosen by Journal Club (journalclub.io), one a day, with links to the original papers. Unofficial feed built from their public episode list.</description>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 21:30:11 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 21:37:46 +0000</lastBuildDate>
+<atom:link href="https://remainsadmin-blip.github.io/journalclub-feed/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>A lightweight 1D-CNN for multi-class ECG arrhythmia classification on the MIT-BIH database</title>
 <link>https://doi.org/10.7717/peerj-cs.4139</link>

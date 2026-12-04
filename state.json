@@ -292,7 +292,7 @@
   },
   "6afd3efa56909b4cddc1e6bd": {
    "title": "Automatic extraction of clinically relevant parameters for tumor board decision support",
-   "tries": 1,
+   "tries": 2,
    "paper": null
   },
   "6afc0a988c2bc20c97b9dc71": {
@@ -504,12 +504,12 @@
   },
   "6aec2a3532c7fcce3b2fa6b2": {
    "title": "Semantic retrieval-augmented translation for radiology reports using small language models: Algorithm development and evaluation",
-   "tries": 1,
+   "tries": 2,
    "paper": null
   },
   "6aeadea6fd3f6d0bdb9343eb": {
    "title": "Prompting strategies for coding in AI-assisted qualitative data analysis",
-   "tries": 1,
+   "tries": 2,
    "paper": null
   },
   "6ae9986615a164e0e07154ee": {
@@ -1472,7 +1472,7 @@
   },
   "6aa39ecf8e4c81ba991fed72": {
    "title": "Novel hydroxynaphthalene and quinoline derivatives effective against Trypanosoma and Leishmania",
-   "tries": 1,
+   "tries": 2,
    "paper": null
   },
   "6aa23980164331575294df4f": {
@@ -2427,7 +2427,7 @@
   },
   "6a5d9307540e303b9d38f92f": {
    "title": "Correcting dry/wet classification bias in precipitation downscaling via generative adversarial networks",
-   "tries": 1,
+   "tries": 2,
    "paper": null
   },
   "6a5c6dbccdb2fb54e02e9334": {
@@ -2729,7 +2729,7 @@
   },
   "6a475026a99c2ff71c788ffc": {
    "title": "Data-driven discovery of meteotsunami patterns from sparse observations",
-   "tries": 1,
+   "tries": 2,
    "paper": null
   },
   "6a45ffc230371eb58ebf44f4": {
