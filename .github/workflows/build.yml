@@ -1,0 +1,29 @@
+name: Build feed
+
+on:
+  schedule:
+    - cron: "30 15 * * *"   # daily, ~1.5h after Journal Club's 6am Pacific send
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build feed
+        run: |
+          python build_feed.py --out docs/feed.xml --state state.json \
+            --self-url "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/feed.xml"
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add docs/feed.xml state.json
+          git diff --cached --quiet || git commit -m "Update feed"
+          git push
