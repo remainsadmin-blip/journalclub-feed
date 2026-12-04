@@ -11,6 +11,13 @@ journal, authors and abstract looked up on Crossref.
 - `.github/workflows/build.yml` — rebuilds the feed daily on GitHub and
   serves it with GitHub Pages from `docs/`
 
+Plain-language summaries: when the repo secret `ANTHROPIC_API_KEY` is set,
+each paper also gets a summary written by Claude (Opus 5.5) from its abstract:
+a one-line takeaway, a short explanation, why it matters, how it could be used,
+jargon explained, and a caveat. Each paper is summarised once and cached in
+`state.json` (about $0.02 per paper). Every matched paper also gets a
+"Free to read" link from OpenAlex where one exists.
+
 Run by hand:
 
 ```bash
