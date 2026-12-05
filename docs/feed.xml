@@ -5,7 +5,17 @@
 <link>https://journalclub.io/episodes</link>
 <description>Papers chosen by Journal Club (journalclub.io), one a day, explained in plain language with links to the original papers. Unofficial feed built from their public episode list.</description>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 21:48:09 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 22:25:27 +0000</lastBuildDate>
+<atom:link href="https://remainsadmin-blip.github.io/journalclub-feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>ACCM-Net: an adaptive CLAHE-CBAM-MobileNet architecture for wheat leaf disease classification</title>
+<link>https://doi.org/10.3389/frai.2026.1951827</link>
+<guid isPermaLink="false">journalclub-6b13debdfed3a36c7a9ffe60</guid>
+<pubDate>Sat, 05 Dec 2026 09:51:57 +0000</pubDate>
+<description>&lt;p&gt;&lt;i&gt;Frontiers in Artificial Intelligence&lt;/i&gt; · 2026 · V. S. S. Babu M, Sarat K. Kotamraju, Sri Kavya K. Ch.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.3389/frai.2026.1951827"&gt;Read the paper&lt;/a&gt; · &lt;a href="https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1951827/pdf"&gt;Free to read&lt;/a&gt; · &lt;a href="https://journalclub.io/episodes"&gt;Journal Club episode (members)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Original abstract:&lt;/b&gt; Wheat disease classification is critical for early detection and crop management, but manual identification is challenging due to visually similar symptoms in early infection stages. Existing deep learning approaches are not adept at addressing class imbalance, complex lesion patterns, and non-uniform field conditions, and thus, practical use is obstructed. To address this, this paper presents ACCM-Net, a fusion architecture founded on a frozen MobileNetV2 backbone and Convolutional Block Attention Module (CBAM) for enhanced feature refinement, combined with adaptive CLAHE and Sobel-based preprocessing to emphasize disease-discriminative regions. The model incorporates dynamic learning rate scheduling for stable training and enhanced generalization. Evaluated on a Kaggle-sourced dataset of 407 wheat leaf images, ACCM-Net attained an overall accuracy of 97.56%, F1-score of 97.60%, sensitivity of 98.41%, and specificity of 98.92%, beating baseline CNN and five other pre-trained models. The results show that ACCM-Net's combination of contrast enhancement, attention mechanisms, and adaptive learning techniques significantly enhances classification accuracy and interpretability and, thus, is a promising practical tool for agricultural diagnostics. Future work will extend the model to other disease classes and explore transformer-based enhancements to further contextual understanding.&lt;/p&gt;</description>
+</item>
 <item>
 <title>A lightweight 1D-CNN for multi-class ECG arrhythmia classification on the MIT-BIH database</title>
 <link>https://doi.org/10.7717/peerj-cs.4139</link>
@@ -1469,15 +1479,6 @@
 <description>&lt;p&gt;&lt;i&gt;BMC Bioinformatics&lt;/i&gt; · 2026 · Josua Stadelmaier, Brandon Malone, Ralf Eggeling&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://doi.org/10.1186/s12859-026-06492-2"&gt;Read the paper&lt;/a&gt; · &lt;a href="https://link.springer.com/content/pdf/10.1186/s12859-026-06492-2.pdf"&gt;Free to read&lt;/a&gt; · &lt;a href="https://journalclub.io/episodes"&gt;Journal Club episode (members)&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;Original abstract:&lt;/b&gt; We study the prediction of T-cell response for specific given peptides, which could, among other applications, be a crucial step towards the development of personalized cancer vaccines. It is a challenging task due to limited, heterogeneous training data featuring a multi-domain structure; such data entail the danger of shortcut learning, where models learn general characteristics of peptide sources, such as the source organism, rather than specific peptide characteristics associated with T-cell response. Using a transformer model for T-cell response prediction, we show that the danger of inflated predictive performance is not merely theoretical but occurs in practice. Consequently, we propose a domain-aware evaluation scheme. We then study different transfer learning techniques to deal with the multi-domain structure and shortcut learning. We demonstrate a per-source fine tuning approach to be effective across a wide range of peptide sources and further show that our final model is competitive with existing state-of-the-art approaches for predicting T-cell responses for human peptides.&lt;/p&gt;</description>
-</item>
-<item>
-<title>ELY-SLAM: An efficient SLAM algorithm with lightweight YOLO-based collaborative perception</title>
-<link>https://doi.org/10.1016/j.array.2026.100844</link>
-<guid isPermaLink="false">journalclub-6a3a2772fb9964ee88f58165</guid>
-<pubDate>Tue, 23 Jun 2026 06:28:02 +0000</pubDate>
-<description>&lt;p&gt;&lt;i&gt;Array&lt;/i&gt; · 2026 · Yawen Zhao, Mahmud Iwan Solihin, Defu Yang et al.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://doi.org/10.1016/j.array.2026.100844"&gt;Read the paper&lt;/a&gt; · &lt;a href="https://doi.org/10.1016/j.array.2026.100844"&gt;Free to read&lt;/a&gt; · &lt;a href="https://journalclub.io/episodes"&gt;Journal Club episode (members)&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Original abstract:&lt;/b&gt; Simultaneous Localization and Mapping (SLAM) is a fundamental capability for autonomous mobile robots operating in unknown environments. However, most visual SLAM systems assume static scenes and incur substantial computational overhead in front-end processing, limiting real-time performance in dynamic environments. This paper presents ELY-SLAM, an efficient SLAM framework that integrates lightweight YOLO object detection for semantic perception. Lucas-Kanade (LK) optical flow is employed for inter-frame tracking, while Progressive Sample Consensus (PROSAC) is adopted for robust outlier rejection. The primary contribution lies in a low-latency heterogeneous GPU-CPU cooperative architecture, where deep learning inference is executed on the GPU and geometric tracking and optimization are processed on the CPU in a parallel and asynchronous manner. This design reduces front-end latency and improves robustness in dynamic environments. Extensive evaluations on the TUM-D and Bonn-D datasets demonstrate that the proposed system achieves improved real-time performance, trajectory accuracy, and robustness, while producing cleaner static maps through effective removal of dynamic objects. These results underscore the potential of ELY-SLAM to enable reliable localization accuracy and real-time for robots in indoor scenarios, thereby contributing to the development of intelligent robotic systems for smart cities and inclusive urban environments.&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
