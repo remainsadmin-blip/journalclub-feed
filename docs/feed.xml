@@ -5,8 +5,17 @@
 <link>https://journalclub.io/episodes</link>
 <description>Papers chosen by Journal Club (journalclub.io), one a day, explained in plain language with links to the original papers. Unofficial feed built from their public episode list.</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 05:51:30 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 07:43:26 +0000</lastBuildDate>
 <atom:link href="https://remainsadmin-blip.github.io/journalclub-feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Trustworthy Cross-Lingual Knowledge Distillation for Clinical NLP: A Conceptual Review of Evidence Preservation, Explainability, Calibration, and Compound Risk</title>
+<link>https://doi.org/10.64229/b81yxs18</link>
+<guid isPermaLink="false">journalclub-6b1a4b891ac7dec9b919e4ce</guid>
+<pubDate>Thu, 10 Dec 2026 06:49:45 +0000</pubDate>
+<description>&lt;p&gt;&lt;i&gt;Journal of Computational Systems and Applications&lt;/i&gt; · 2026 · Hamza Qureshi, Hamid Ghous&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.64229/b81yxs18"&gt;Read the paper&lt;/a&gt; · &lt;a href="https://jcsa.cultechpub.com/jcsa/article/download/98/21"&gt;Free to read&lt;/a&gt; · &lt;a href="https://journalclub.io/episodes"&gt;Journal Club episode (members)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Original abstract:&lt;/b&gt; Under low-resource conditions, knowledge distillation is a feasible approach to reduce the size of the clinical language models. But similarity between teacher and student task scores is not enough to ensure clinical deployment. The accuracy and F1 may not evolve but the evidence links, contraindications, reasoning boundaries, explanation quality and uncertainty can change during compression. This problem is complicated by the fact that there is limited variation of the terminology, context, population shift, and target language validation as part of the cross lingual transfer. This conceptual review connects the dots on research in clinical NLP, multilingual transfer, compression, factual grounding, explainable AI, calibration, fairness and deployment safety. It is the first to create evidence drift, wherein the link between a recommendation or advice and clinical evidence weakened. Evidence-based distillation, clinicians and patients dual explanations and explanation-based calibration with a taxonomy of 12 categories of single, paired and compounded errors are used for analysis. The loss of evidence and translation error, the incomplete explanation, the overconfidence and the hidden stratification can combine to form a clinical-risk cascade in a chronic disease scenario. Evaluation occurs in the following nodes, Task performance, Evidence fidelity, Explanation fidelity, Calibration, Stakeholder utility and Cascade safety, organized in the format of an operational…&lt;/p&gt;</description>
+</item>
 <item>
 <title>Low-cost modular IoT gateway with LLM-assisted design-time firmware generation</title>
 <link>https://doi.org/10.1007/s43926-026-00451-2</link>
@@ -1470,15 +1479,6 @@
 <description>&lt;p&gt;&lt;i&gt;SoftwareX&lt;/i&gt; · 2026 · Rubén Rodriguez-Cardos, Jared D.T. Guerrero-Sosa, Andres Montoro-Montarroso et al.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://doi.org/10.1016/j.softx.2026.102681"&gt;Read the paper&lt;/a&gt; · &lt;a href="https://doi.org/10.1016/j.softx.2026.102681"&gt;Free to read&lt;/a&gt; · &lt;a href="https://journalclub.io/episodes"&gt;Journal Club episode (members)&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;Original abstract:&lt;/b&gt; Elastic Patterns provide a physically grounded classification framework combining fuzzy logic, cognitive psychology, and elasticity theory. Their empirical validation, however, requires systematic and reproducible experimentation. This paper presents an automated experimentation platform designed under Machine Learning Operations (MLOps) principles to support Elastic Pattern research. The platform integrates Docker for containerisation, Apache Airflow for workflow orchestration, and MLflow for experiment tracking and model management. It enables version-controlled execution, parallel evaluation of deformation strategies, structured metadata logging, and centralised storage of results. The proposed infrastructure enhances reproducibility, scalability, and comparative analysis, bridging the gap between theoretical development and operational experimentation.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Detecting Uncoded Self-Harm in Veterans’ Electronic Health Records Using Positive and Unlabeled Learning: Retrospective Cohort Study</title>
-<link>https://doi.org/10.2196/89071</link>
-<guid isPermaLink="false">journalclub-6a40ba93f0239e860d3bbbeb</guid>
-<pubDate>Sun, 28 Jun 2026 06:09:23 +0000</pubDate>
-<description>&lt;p&gt;&lt;i&gt;Journal of Medical Internet Research&lt;/i&gt; · 2026 · Praveen Kumar, Alexandria D Viszolay, Rajesh Upadhayaya et al.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://doi.org/10.2196/89071"&gt;Read the paper&lt;/a&gt; · &lt;a href="https://doi.org/10.2196/89071"&gt;Free to read&lt;/a&gt; · &lt;a href="https://journalclub.io/episodes"&gt;Journal Club episode (members)&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Original abstract:&lt;/b&gt; Background Underdiagnosis and undercoding are common across mental health conditions, particularly suicide and self-harm. This leaves health care datasets lacking reliable negative examples needed for predictive modeling, phenotype prevalence estimation, and identification of individuals at elevated risk. We use positive and unlabeled (PU) learning to address this challenge. Objective This study aims to identify US Veterans whose self-harm events were not explicitly captured through diagnostic codes in electronic health records (EHRs) and estimate the underlying prevalence using a novel PU learning algorithm. Methods We performed a retrospective cohort study using Veterans Health Administration EHRs (from October 1, 1999, to August 31, 2019), selecting a random 25% sample of 1,329,120 Veterans out of 5,316,480 (1,193,563 males and 135,557 females) with at least 2 years of observation. The study cohort comprised 24,625 Veterans with coded self-harm and 1,304,495 uncoded, with the mean ages of 38.39 (SD 12.17) and 48.76 (SD 15.04) years, respectively. We applied our PULSNAR (positive unlabeled learning selected not at random) algorithm to estimate the proportion of individuals with uncoded self-harm. Covariates included age, medical conditions, procedures, and clinical observations. Four experts (raters) independently reviewed charts of 97 uncoded Veterans, each selected from 1% intervals of calibrated PULSNAR probabilities from 0.01 to 0.97. Agreement was assessed among…&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

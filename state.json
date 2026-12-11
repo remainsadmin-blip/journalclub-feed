@@ -3498,6 +3498,24 @@
     "oa_url": "https://doi.org/10.1007/s43926-026-00451-2",
     "openalex": "done"
    }
+  },
+  "6b1a4b891ac7dec9b919e4ce": {
+   "title": "Trustworthy Cross-Lingual Knowledge Distillation for Clinical NLP: A Conceptual Review of Evidence Preservation, Explainability, Calibration, and Compound Risk",
+   "tries": 1,
+   "paper": {
+    "doi": "10.64229/b81yxs18",
+    "journal": "Journal of Computational Systems and Applications",
+    "authors": [
+     "Hamza Qureshi",
+     "Hamid Ghous"
+    ],
+    "year": 2026,
+    "abstract": "Under low-resource conditions, knowledge distillation is a feasible approach to reduce the size of the clinical language models. But similarity between teacher and student task scores is not enough to ensure clinical deployment. The accuracy and F1 may not evolve but the evidence links, contraindications, reasoning boundaries, explanation quality and uncertainty can change during compression. This problem is complicated by the fact that there is limited variation of the terminology, context, population shift, and target language validation as part of the cross lingual transfer. This conceptual review connects the dots on research in clinical NLP, multilingual transfer, compression, factual grounding, explainable AI, calibration, fairness and deployment safety. It is the first to create evidence drift, wherein the link between a recommendation or advice and clinical evidence weakened. Evidence-based distillation, clinicians and patients dual explanations and explanation-based calibration with a taxonomy of 12 categories of single, paired and compounded errors are used for analysis. The loss of evidence and translation error, the incomplete explanation, the overconfidence and the hidden stratification can combine to form a clinical-risk cascade in a chronic disease scenario. Evaluation occurs in the following nodes, Task performance, Evidence fidelity, Explanation fidelity, Calibration, Stakeholder utility and Cascade safety, organized in the format of an operational framework. Their classification and structure assist each other in future empirical studies of the trustworthy multilingual compression. Evaluation should be connected to predictive performance and should be auditable, explainable in a role/aware and culture/aware manner and be calibrated to the target population, include explicit abstention, and include intersectional subgroup monitoring.",
+    "match": 0.951,
+    "is_oa": true,
+    "oa_url": "https://jcsa.cultechpub.com/jcsa/article/download/98/21",
+    "openalex": "done"
+   }
   }
  }
 }
