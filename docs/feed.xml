@@ -5,8 +5,17 @@
 <link>https://journalclub.io/episodes</link>
 <description>Papers chosen by Journal Club (journalclub.io), one a day, explained in plain language with links to the original papers. Unofficial feed built from their public episode list.</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 07:43:26 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 07:47:17 +0000</lastBuildDate>
 <atom:link href="https://remainsadmin-blip.github.io/journalclub-feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Hybrid PSO–GWO feature selection for IoT DDoS detection with IDS/IPS-oriented deployment</title>
+<link>https://doi.org/10.1007/s43926-026-00544-y</link>
+<guid isPermaLink="false">journalclub-6b1ba8ac7c0505b720df4d58</guid>
+<pubDate>Fri, 11 Dec 2026 07:39:24 +0000</pubDate>
+<description>&lt;p&gt;&lt;i&gt;Discover Internet of Things&lt;/i&gt; · 2026 · Abdallah S. Hyassat, Mosleh M. Abualhaj, Motasem M. Elshourbagy et al.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1007/s43926-026-00544-y"&gt;Read the paper&lt;/a&gt; · &lt;a href="https://link.springer.com/content/pdf/10.1007/s43926-026-00544-y.pdf"&gt;Free to read&lt;/a&gt; · &lt;a href="https://journalclub.io/episodes"&gt;Journal Club episode (members)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Original abstract:&lt;/b&gt; The rapid growth of IoT networks has increased their exposure to Distributed Denial-of-Service (DDoS) attacks, particularly HTTP flood attacks that can disrupt service availability in resource-constrained environments. To address the challenges of high-dimensional flow-based traffic data and the need for accurate and efficient detection, this study proposes a hybrid PSO–GWO feature selection framework for HTTP flood-based IoT DDoS attack detection. Particle Swarm Optimization (PSO) and Grey Wolf Optimizer (GWO) are applied independently, and their selected subsets are combined after optimization using post-selection union and intersection strategies. Their outputs are then combined using two feature construction strategies: union (PSO∪GWO) and intersection (PSO∩GWO). The union strategy preserves broader complementary feature information, while the intersection strategy produces a compact subset for lightweight screening. Experiments are conducted specifically on the IoT-DDoS-HTTP_Flood subset of the CIC IoT-DIAD 2024 dataset; therefore, the reported findings are limited to this attack scenario. Among the evaluated classifiers, XGBoost achieved the highest mean performance. Results show that PSO∪GWO with XGBoost reaches 99.38% Accuracy, 99.31% Recall, and 99.40% F1-score while maintaining high Precision. In contrast, PSO∩GWO provides a more compact feature representation with lower computational cost. These findings highlight the trade-off between feature diversity and…&lt;/p&gt;</description>
+</item>
 <item>
 <title>Trustworthy Cross-Lingual Knowledge Distillation for Clinical NLP: A Conceptual Review of Evidence Preservation, Explainability, Calibration, and Compound Risk</title>
 <link>https://doi.org/10.64229/b81yxs18</link>
@@ -1470,15 +1479,6 @@
 <description>&lt;p&gt;&lt;i&gt;Informatics in Medicine Unlocked&lt;/i&gt; · 2026 · Samuel T.M. Ball&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://doi.org/10.1016/j.imu.2026.101763"&gt;Read the paper&lt;/a&gt; · &lt;a href="https://www.sciencedirect.com/science/article/pii/S235291482600033X/pdf"&gt;Free to read&lt;/a&gt; · &lt;a href="https://journalclub.io/episodes"&gt;Journal Club episode (members)&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;Original abstract:&lt;/b&gt; The clinical integration of AI in medical imaging faces challenges in generalizability, robustness, and trust, largely due to a lack of uncertainty quantification, resulting in “confidently incorrect” outputs. This paper introduces a novel framework using Bayesian deep learning, specifically Bayes by Backprop, for optical coherence tomography (OCT) image segmentation including uncertainty-aware corrections and feature engineering. Our approach provides precise segmentations along with epistemic and aleatoric uncertainty estimates; these uncertainties are valuable for identifying out-of-distribution (OOD) samples and facilitating automated segmentation corrections, thereby enhancing AI model reliability and interpretability in clinical contexts. Comparative analyses show our Bayesian models achieve comparable or marginally superior performance to deterministic counterparts, while offering significant qualitative gains in transparency and explainability, fostering greater clinician confidence. This work also demonstrates uncertainty-aware feature engineering by leveraging probabilistic Bayesian neural network outputs to derive robust clinical features, such as retinal layer volumes, complete with associated uncertainty estimates. This enables more sophisticated downstream statistical analyses, including mixed-effects modelling which can differentiate between model-induced variance and inter-sample variability. Ultimately, this research contributes to bridging the gap between…&lt;/p&gt;</description>
-</item>
-<item>
-<title>Towards an MLOps infrastructure for Elastic Pattern experimentation</title>
-<link>https://doi.org/10.1016/j.softx.2026.102681</link>
-<guid isPermaLink="false">journalclub-6a420a5841975957dc5e070d</guid>
-<pubDate>Mon, 29 Jun 2026 06:02:00 +0000</pubDate>
-<description>&lt;p&gt;&lt;i&gt;SoftwareX&lt;/i&gt; · 2026 · Rubén Rodriguez-Cardos, Jared D.T. Guerrero-Sosa, Andres Montoro-Montarroso et al.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://doi.org/10.1016/j.softx.2026.102681"&gt;Read the paper&lt;/a&gt; · &lt;a href="https://doi.org/10.1016/j.softx.2026.102681"&gt;Free to read&lt;/a&gt; · &lt;a href="https://journalclub.io/episodes"&gt;Journal Club episode (members)&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Original abstract:&lt;/b&gt; Elastic Patterns provide a physically grounded classification framework combining fuzzy logic, cognitive psychology, and elasticity theory. Their empirical validation, however, requires systematic and reproducible experimentation. This paper presents an automated experimentation platform designed under Machine Learning Operations (MLOps) principles to support Elastic Pattern research. The platform integrates Docker for containerisation, Apache Airflow for workflow orchestration, and MLflow for experiment tracking and model management. It enables version-controlled execution, parallel evaluation of deformation strategies, structured metadata logging, and centralised storage of results. The proposed infrastructure enhances reproducibility, scalability, and comparative analysis, bridging the gap between theoretical development and operational experimentation.&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
