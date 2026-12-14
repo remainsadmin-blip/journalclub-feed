@@ -3560,6 +3560,25 @@
     "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1049/sfw2/4640940",
     "openalex": "done"
    }
+  },
+  "6b1e31f0dd6b97f0519f779a": {
+   "title": "Machine learning force field molecular dynamics simulation of interfacial reactions on platinum in concentrated aqueous electrolytes",
+   "tries": 1,
+   "paper": {
+    "doi": "10.1038/s41524-026-02260-1",
+    "journal": "npj Computational Materials",
+    "authors": [
+     "Hao Yu",
+     "Norio Takenaka",
+     "Atsuo Yamada"
+    ],
+    "year": 2026,
+    "abstract": "Abstract Aqueous lithium-ion batteries provide a promising route toward safe and sustainable energy storage, yet their energy density is constrained by the narrow electrochemical stability window of aqueous electrolytes. Although high salt concentrations can kinetically extend the cathodic limit of the electrolyte via anion-derived interphases, this effect depends strongly on the electrode material and is absent on platinum. To elucidate the interfacial reaction mechanisms behind the absence of cathodic-limit extension on platinum, we performed molecular dynamics simulations based on a machine learning force field, combining near first-principles accuracy with large-scale configurational sampling. The simulations reveal a dominant pathway for anion decomposition on a hydrogen-covered platinum surface under cathodic conditions, mediated by adsorbed hydrogen (H * ). However, this pathway directly competes with hydrogen evolution via the Tafel step (2H * → H 2 ) at comparable activation barriers, suppressing the formation of stable anion-derived interphases and the extension of the cathodic limit. These findings reveal interfacial H * coverage as a key factor governing electrode-dependent cathodic stabilization in concentrated aqueous electrolytes.",
+    "match": 1.0,
+    "is_oa": true,
+    "oa_url": "https://www.nature.com/articles/s41524-026-02260-1_reference.pdf",
+    "openalex": "done"
+   }
   }
  }
 }
