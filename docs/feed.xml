@@ -5,8 +5,17 @@
 <link>https://journalclub.io/episodes</link>
 <description>Papers chosen by Journal Club (journalclub.io), one a day, explained in plain language with links to the original papers. Unofficial feed built from their public episode list.</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 05:48:14 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 12:07:11 +0000</lastBuildDate>
 <atom:link href="https://remainsadmin-blip.github.io/journalclub-feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Conservation laws for explainability in spiking neural networks</title>
+<link>https://doi.org/10.1088/2632-2153/aeb647</link>
+<guid isPermaLink="false">journalclub-6b1f9985eda6fa031be327bc</guid>
+<pubDate>Mon, 14 Dec 2026 07:23:49 +0000</pubDate>
+<description>&lt;p&gt;&lt;i&gt;Machine Learning: Science and Technology&lt;/i&gt; · 2026 · Sylvester Kaczmarek&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1088/2632-2153/aeb647"&gt;Read the paper&lt;/a&gt; · &lt;a href="https://iopscience.iop.org/article/10.1088/2632-2153/aeb647/pdf"&gt;Free to read&lt;/a&gt; · &lt;a href="https://journalclub.io/episodes"&gt;Journal Club episode (members)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Original abstract:&lt;/b&gt; Explainability in event-driven dynamical models such as spiking neural networks (SNNs) is often adapted from methods developed for static networks, even though the explanation itself is defined over a spatio-temporal computation graph. We present a conservation-law interpretation of layer-wise relevance propagation (LRP) in SNNs as a discrete transport scheme on the unrolled graph, where relevance is the transported quantity and the redistribution rule defines a flux on graph edges. We derive a graph-based spatio-temporal continuity equation, make residual terms and stabilizer-induced sinks explicit, and analyze numerical failure modes associated with thresholding, gating, and signed relevance. We further formulate a flux-corrected threshold redistribution rule that normalizes backward messages at active spike events when the normalization is well posed. We evaluate the method on cislunar telemetry and DVS128 Gesture against Spiking Integrated Gradients and SNN-DeepLIFT across 10 independent runs. Conservation-LRP achieves AOPC values of 0.42 ± 0.03 on CARD and 0.38 ± 0.04 on DVS128 Gesture, with a normalized completeness residual of 0.62 ± 0.18 % and a top-layer randomization correlation of 0.12 ± 0.04 . In a component-level ablation, disabling flux correction increases the threshold-node residual from 0.11 ± 0.05 % to 6.27 ± 1.10 % and the completeness residual from 0.62 ± 0.18 % to 3.84 ± 0.72 % , while perturbation AOPC changes only modestly. These results support…&lt;/p&gt;</description>
+</item>
 <item>
 <title>Machine learning force field molecular dynamics simulation of interfacial reactions on platinum in concentrated aqueous electrolytes</title>
 <link>https://doi.org/10.1038/s41524-026-02260-1</link>
@@ -1470,15 +1479,6 @@
 <guid isPermaLink="false">journalclub-6a475026a99c2ff71c788ffc</guid>
 <pubDate>Fri, 03 Jul 2026 06:01:10 +0000</pubDate>
 <description>&lt;p&gt;&lt;a href="https://scholar.google.com/scholar?q=Data-driven+discovery+of+meteotsunami+patterns+from+sparse+observations"&gt;Find the paper on Google Scholar&lt;/a&gt; · &lt;a href="https://journalclub.io/episodes"&gt;Journal Club episode (members)&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Looking around: comparing eye-tracking metrics among designers with and without ADHD during convergent and divergent thinking tasks</title>
-<link>https://doi.org/10.1017/dsj.2026.10059</link>
-<guid isPermaLink="false">journalclub-6a45ffc230371eb58ebf44f4</guid>
-<pubDate>Thu, 02 Jul 2026 06:05:54 +0000</pubDate>
-<description>&lt;p&gt;&lt;i&gt;Design Science&lt;/i&gt; · 2026 · Rachel Kimball, Rohan Prabhu&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://doi.org/10.1017/dsj.2026.10059"&gt;Read the paper&lt;/a&gt; · &lt;a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5908351BC409063F12545B1D3B5AE7BE/S2053470126100596a.pdf/div-class-title-looking-around-comparing-eye-tracking-metrics-among-designers-with-and-without-adhd-during-convergent-and-divergent-thinking-tasks-div.pdf"&gt;Free to read&lt;/a&gt; · &lt;a href="https://journalclub.io/episodes"&gt;Journal Club episode (members)&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Original abstract:&lt;/b&gt; Divergent and convergent thinking are critical processes in design, ensuring that solutions are plentiful, widely applicable, original and useful. Prior research has examined the cognitive underpinnings of these types of thinking, including the relationship between cognitive load and task performance. Additionally, prior research has highlighted the impact of ADHD on divergent and convergent thinking performance and the impact of ADHD on eye-tracking metrics. However, limited research has studied the impact of ADHD on eye-tracking metrics during convergent and divergent thinking tasks, particularly in a design context. In this exploratory study with undergraduate engineering students, we aim to compare saccades, fixations and pupil diameter – proxies for cognitive load – between participants with and without ADHD performing convergent and divergent thinking design tasks. We find no significant differences between individuals with and without ADHD; however, participants, irrespective of ADHD diagnosis, exhibited more frequent saccades, shorter fixations, smaller ranges in pupil diameter and larger standard deviations in pupil diameter during the convergent thinking task. We discuss the possible implications of these differences on our understanding of creativity using eye-tracking metrics.&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
