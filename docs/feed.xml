@@ -5,8 +5,17 @@
 <link>https://journalclub.io/episodes</link>
 <description>Papers chosen by Journal Club (journalclub.io), one a day, explained in plain language with links to the original papers. Unofficial feed built from their public episode list.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 12:07:11 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 07:26:07 +0000</lastBuildDate>
 <atom:link href="https://remainsadmin-blip.github.io/journalclub-feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Benchmarking Large Language Model Inference on Limited-Resource Edge Systems</title>
+<link>https://doi.org/10.3390/electronics15112451</link>
+<guid isPermaLink="false">journalclub-6b20ee86c2d4f0884d37a380</guid>
+<pubDate>Tue, 15 Dec 2026 07:38:46 +0000</pubDate>
+<description>&lt;p&gt;&lt;i&gt;Electronics&lt;/i&gt; · 2026 · Henrikas Giedra, Dalius Matuzevičius, Tomyslav Sledevič et al.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.3390/electronics15112451"&gt;Read the paper&lt;/a&gt; · &lt;a href="https://www.mdpi.com/2079-9292/15/11/2451/pdf"&gt;Free to read&lt;/a&gt; · &lt;a href="https://journalclub.io/episodes"&gt;Journal Club episode (members)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Original abstract:&lt;/b&gt; Large language models (LLMs) are increasingly considered for deployment on edge and limited-resource systems, where local inference can reduce latency, improve privacy, and decrease dependence on cloud infrastructure. While prior studies have evaluated either task accuracy or hardware efficiency in isolation, few benchmarks combine generation-based response-quality evaluation with real-device power measurements on a representative limited-resource platform. This study addresses that gap by benchmarking twelve compact and mid-scale open-weight LLMs (sub-1B to 8B parameters), evaluating generation-based accuracy on a desktop platform and measuring deployment efficiency—throughput, power consumption, and energy use—on an NVIDIA Jetson Orin Nano Super; the accuracy–efficiency trade-off is thus established at the model-configuration level. Unlike prior Jetson-based evaluations relying solely on internal telemetry, this work pairs generation-compatible lm-eval accuracy tasks with a dual power-measurement setup that combines internal tegrastats rail readings with external board-level input power measured using a digital multimeter and explicitly compares GPU-accelerated and CPU-only inference modes. GPU-accelerated inference provided a clear advantage, increasing median throughput from 7.12 to 18.13 tok/s and improving external-meter energy efficiency from 0.453 to 0.823 tok/J, despite higher mean input power. Sub-1B models offered the best throughput and energy efficiency, whereas…&lt;/p&gt;</description>
+</item>
 <item>
 <title>Conservation laws for explainability in spiking neural networks</title>
 <link>https://doi.org/10.1088/2632-2153/aeb647</link>
@@ -1472,13 +1481,6 @@
 <description>&lt;p&gt;&lt;i&gt;Materials Genome Engineering Advances&lt;/i&gt; · 2026 · Zhiyang Shu, Chao Wang, Changsheng Feng et al.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://doi.org/10.1002/mgea.70064"&gt;Read the paper&lt;/a&gt; · &lt;a href="https://doi.org/10.1002/mgea.70064"&gt;Free to read&lt;/a&gt; · &lt;a href="https://journalclub.io/episodes"&gt;Journal Club episode (members)&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;Original abstract:&lt;/b&gt; Lattice structures enable tailored mechanical properties for aerospace, biomedical, and energy applications, yet navigating their vast design space while meeting complex performance requirements remains challenging. Here, we introduce DeepSeek‐Lattice‐KG, an intelligent framework synergistically integrating a domain‐adapted 14B‐parameter large language models with knowledge graphs for lattice structure design. The model was fine‐tuned on 2500 peer‐reviewed articles and integrated with a knowledge graph containing 658,623 entities from 50,000 publications, enabling both generative reasoning and graph‐based knowledge validation. Evaluation on 2100 expert‐curated questions across six technical domains demonstrates 94.8% accuracy, surpassing DeepSeek‐R1‐670B (88.2%) and conventional fine‐tuning approaches, while ensuring data privacy and computational efficiency. Through dynamic knowledge augmentation, the framework maintains 93% accuracy on 2025 emerging topics versus 77% for static systems, enabling real‐time updates without retraining. Engineering case studies demonstrate the framework's capability to synthesize knowledge across thousands of publications for design exploration. This work establishes a paradigm that domain‐specialized small models combined with structured knowledge provide an efficient alternative to large general‐purpose systems for specialized engineering domains.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Data-driven discovery of meteotsunami patterns from sparse observations</title>
-<link>https://journalclub.io/episodes</link>
-<guid isPermaLink="false">journalclub-6a475026a99c2ff71c788ffc</guid>
-<pubDate>Fri, 03 Jul 2026 06:01:10 +0000</pubDate>
-<description>&lt;p&gt;&lt;a href="https://scholar.google.com/scholar?q=Data-driven+discovery+of+meteotsunami+patterns+from+sparse+observations"&gt;Find the paper on Google Scholar&lt;/a&gt; · &lt;a href="https://journalclub.io/episodes"&gt;Journal Club episode (members)&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
