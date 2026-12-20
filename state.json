@@ -3693,6 +3693,33 @@
     "oa_url": "https://link.springer.com/content/pdf/10.1007/s43926-026-00550-0.pdf",
     "openalex": "done"
    }
+  },
+  "6b276547af9ef8942bad31d1": {
+   "title": "Towards generalizable deep ptychography neural networks",
+   "tries": 1,
+   "paper": {
+    "doi": "10.1038/s41524-026-02198-4",
+    "journal": "npj Computational Materials",
+    "authors": [
+     "Albert Vong",
+     "Steven Henke",
+     "Oliver Hoidn",
+     "Hanna Ruth",
+     "Junjing Deng",
+     "Alexander Hexemer",
+     "David Shapiro",
+     "Apurva Mehta",
+     "Arianna Gleason",
+     "Levi Hancock",
+     "Nicholas Schwarz"
+    ],
+    "year": 2026,
+    "abstract": "Abstract X-ray ptychography is a data-intensive imaging technique expected to become ubiquitous at next-generation light sources delivering many-fold increases in coherent flux. The need for real-time feedback under accelerated acquisition rates motivates surrogate reconstruction models like deep neural networks, which offer orders-of-magnitude speedup over conventional methods. However, existing deep learning approaches lack robustness across diverse experimental conditions. We propose an unsupervised training workflow emphasizing probe conditioning by combining experimentally-measured probes with synthetic, procedurally generated objects. This probe-centric approach enables a single physics-informed neural network to reconstruct unseen experiments across multiple beamlines—among the first demonstrations of multi-probe generalization. We find probe conditioning is equally important as in-distribution training; models trained using this synthetic workflow achieve reconstruction fidelity comparable to those trained exclusively on experimental data, even when changing the type of synthetic training object. The proposed approach enables training of experiment-steering models that provide real-time feedback under dynamic experimental conditions.",
+    "match": 1.0,
+    "is_oa": true,
+    "oa_url": "https://doi.org/10.1038/s41524-026-02198-4",
+    "openalex": "done"
+   }
   }
  }
 }

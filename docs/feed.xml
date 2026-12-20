@@ -5,8 +5,17 @@
 <link>https://journalclub.io/episodes</link>
 <description>Papers chosen by Journal Club (journalclub.io), one a day, explained in plain language with links to the original papers. Unofficial feed built from their public episode list.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 19:12:11 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 19:26:12 +0000</lastBuildDate>
 <atom:link href="https://remainsadmin-blip.github.io/journalclub-feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Towards generalizable deep ptychography neural networks</title>
+<link>https://doi.org/10.1038/s41524-026-02198-4</link>
+<guid isPermaLink="false">journalclub-6b276547af9ef8942bad31d1</guid>
+<pubDate>Sun, 20 Dec 2026 05:19:03 +0000</pubDate>
+<description>&lt;p&gt;&lt;i&gt;npj Computational Materials&lt;/i&gt; · 2026 · Albert Vong, Steven Henke, Oliver Hoidn et al.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1038/s41524-026-02198-4"&gt;Read the paper&lt;/a&gt; · &lt;a href="https://doi.org/10.1038/s41524-026-02198-4"&gt;Free to read&lt;/a&gt; · &lt;a href="https://journalclub.io/episodes"&gt;Journal Club episode (members)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Original abstract:&lt;/b&gt; X-ray ptychography is a data-intensive imaging technique expected to become ubiquitous at next-generation light sources delivering many-fold increases in coherent flux. The need for real-time feedback under accelerated acquisition rates motivates surrogate reconstruction models like deep neural networks, which offer orders-of-magnitude speedup over conventional methods. However, existing deep learning approaches lack robustness across diverse experimental conditions. We propose an unsupervised training workflow emphasizing probe conditioning by combining experimentally-measured probes with synthetic, procedurally generated objects. This probe-centric approach enables a single physics-informed neural network to reconstruct unseen experiments across multiple beamlines—among the first demonstrations of multi-probe generalization. We find probe conditioning is equally important as in-distribution training; models trained using this synthetic workflow achieve reconstruction fidelity comparable to those trained exclusively on experimental data, even when changing the type of synthetic training object. The proposed approach enables training of experiment-steering models that provide real-time feedback under dynamic experimental conditions.&lt;/p&gt;</description>
+</item>
 <item>
 <title>SLA-aware cooperative service caching in MEC via graph-attention demand prediction and migration-constrained reinforcement learning</title>
 <link>https://doi.org/10.1007/s43926-026-00550-0</link>
@@ -1472,15 +1481,6 @@
 <description>&lt;p&gt;&lt;i&gt;Design Science&lt;/i&gt; · 2026 · Judith Sophie van Remmen, David Scherb, Johannes Stauch et al.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://doi.org/10.1017/dsj.2026.10065"&gt;Read the paper&lt;/a&gt; · &lt;a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/EB04B42BD300851A7A73DA37F535E516/S2053470126100651a.pdf/div-class-title-a-modular-framework-for-integrating-gender-specific-requirements-into-product-development-div.pdf"&gt;Free to read&lt;/a&gt; · &lt;a href="https://journalclub.io/episodes"&gt;Journal Club episode (members)&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;Original abstract:&lt;/b&gt; Current engineering design practices often overlook gender-specific needs, leading to usability deficits and safety risks – particularly for women. This paper introduces a modular framework that systematically integrates gender-specific requirements into the entire product development process. Drawing from empirical studies and existing design standards, the framework addresses four core deficits: biased data, inadequate requirement definitions, low awareness of gender sensitivity in engineering and the lack of integration in existing development models. Structured into five modules – ranging from context analysis to implementation – it offers practical tools for capturing physiological and psychosocial gender differences, aligning user requirements with inclusive design solutions and validating outcomes through gender-aware evaluation methods. Designed for compatibility with established frameworks such as VDI 2221 and ISO 9241-210, the framework enables seamless integration into industrial workflows. It supports more equitable, usable and market-relevant products while promoting diversity as a driver of innovation. Future research will focus on empirical validation and digital tool integration to further enhance its industrial applicability.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Leveraging a Passive MRAM Crossbar for Hardware-in-the-Loop and Continual learning</title>
-<link>https://doi.org/10.1109/jxcdc.2026.3702001</link>
-<guid isPermaLink="false">journalclub-6a4ddd484d0417d65ead5b41</guid>
-<pubDate>Wed, 08 Jul 2026 05:16:56 +0000</pubDate>
-<description>&lt;p&gt;&lt;i&gt;IEEE Journal on Exploratory Solid-State Computational Devices and Circuits&lt;/i&gt; · 2026 · M. Drouhin, M. Grelier, M. Deroo et al.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://doi.org/10.1109/jxcdc.2026.3702001"&gt;Read the paper&lt;/a&gt; · &lt;a href="https://doi.org/10.1109/jxcdc.2026.3702001"&gt;Free to read&lt;/a&gt; · &lt;a href="https://journalclub.io/episodes"&gt;Journal Club episode (members)&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Original abstract:&lt;/b&gt; Artificial neural networks have enabled major advances in artificial intelligence, yet their growing computational and energy demands challenge conventional von Neumann architectures due to the costly separation of memory and processing. In-memory computing has emerged as a promising solution, particularly through memristive crossbar arrays capable of performing multiply-and-accumulate operations directly within memory. Among non-volatile memory technologies, magnetic tunnel junctions, the core elements of MRAM, offer high endurance, non-volatility, and CMOS compatibility, making them attractive candidates for neuromorphic systems. In this work, we report inference results on a 15 × 15 MRAM crossbar, benchmarking experimental measurements against numerical simulations. We further demonstrate hardware-in-the-loop inference and experimentally validate metaplasticity mechanisms enabling continual learning on simple tasks. These results highlight the potential of MRAM-based in-memory architectures for adaptive, energy-efficient, and scalable AI hardware.&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
