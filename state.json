@@ -3738,6 +3738,26 @@
     "oa_url": "https://www.mdpi.com/2078-2489/17/7/618/pdf?version=1782206093",
     "openalex": "done"
    }
+  },
+  "6b2a6578a9043fd7d4c70ad6": {
+   "title": "Reframing Internal Audit Through Emerging AI Technologies: Toward an Integration Framework and Assessment Model",
+   "tries": 1,
+   "paper": {
+    "doi": "10.3390/electronics15112280",
+    "journal": "Electronics",
+    "authors": [
+     "Ionut-Florin Anica-Popa",
+     "Cătălin-Georgel Tudor",
+     "Liana-Elena Anica-Popa",
+     "Marinela Vrîncianu"
+    ],
+    "year": 2026,
+    "abstract": "The rapid adoption of artificial intelligence (AI) technologies into organizational information systems is reshaping internal audit practices and governance mechanisms. Nevertheless, notable gaps persist in both the academic literature and professional practice in integrating AI technologies within the internal audit function and in assessing its maturity level. To address these limitations, this study employs a two-stage methodological approach. First, a Systematic Literature Review (SLR) was conducted following PRISMA 2020 and PRISMA-S guidelines to synthesize existing knowledge and identify structural gaps in AI integration within the internal audit function (IAF). Second, drawing on the SLR findings, the study follows a theory-building and conceptual artifact-design approach. Three instruments are developed and assessed: the Internal Audit–Artificial Intelligence Integration Framework (IA-AIIF), the Internal Audit–AI Integration Assessment Cube (IA-AI Cube), and a Hierarchical Weighted Scoring Model (HWSM). These instruments enable the multidimensional evaluation of AI integration across technical, operational, and governance dimensions. They may offer guidance for both practitioners and researchers advancing AI-enabled approaches within the IAF. The findings suggest practical, managerial, and theoretical contributions by supporting AI integration in internal audit practice, outlining implementation-oriented recommendations for AI adoption, and advancing the body of knowledge at the intersection of internal audit and emerging AI technologies.",
+    "match": 1.0,
+    "is_oa": true,
+    "oa_url": "https://www.mdpi.com/2079-9292/15/11/2280/pdf?version=1779702077",
+    "openalex": "done"
+   }
   }
  }
 }
