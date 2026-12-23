@@ -3758,6 +3758,26 @@
     "oa_url": "https://www.mdpi.com/2079-9292/15/11/2280/pdf?version=1779702077",
     "openalex": "done"
    }
+  },
+  "6b2b7d5b3ab77f6dcff2c4d8": {
+   "title": "An Improved TF-IDF Method for Handling Keyword Extraction Issue: An Example of Biocatalysts Corpus",
+   "tries": 1,
+   "paper": {
+    "doi": "10.31534/engmod.2026.2.ri.02m",
+    "journal": "International Journal for Engineering Modelling",
+    "authors": [
+     "Liang-Ching Chen",
+     "Sheng-Yu Wen",
+     "Kuei-Hu Chang",
+     "Jeng-Fung Hung"
+    ],
+    "year": 2026,
+    "abstract": "Keywords are essential for identifying key topics in high-impact research areas such as the use of biocatalysts in chemistry, biotechnology, and environmental science. Although term frequency-inverse document frequency (TF-IDF) is a fundamental natural language processing (NLP) and artificial intelligence (AI) technique, it faces limitations in capturing current trend information. Its reliance on individual document statistics often leads to ineffective keyword ranking during keyword extraction. To overcome these constraints, this study proposes an improved TF-IDF method and validates it using 15 highly cited articles indexed in the Web of Science (WOS) in 2023. The main contributions are: (1) developing a new NLP tool capable of extracting quantitative parameter data from specialized target corpora; (2) defining document importance through the journal impact factor (IF), a long-standing indicator of journal influence in WOS; (3) integrating TF, IDF, and IF into a novel equation derived from the risk priority number (RPN) framework; and (4) enabling keyword ranking across the entire corpus to identify prominent high-impact research themes represented in the selected literature.",
+    "match": 1.0,
+    "is_oa": true,
+    "oa_url": "https://hrcak.srce.hr/file/509649",
+    "openalex": "done"
+   }
   }
  }
 }
