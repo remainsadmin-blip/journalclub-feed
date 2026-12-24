@@ -3778,6 +3778,25 @@
     "oa_url": "https://hrcak.srce.hr/file/509649",
     "openalex": "done"
    }
+  },
+  "6b2ce526165dca88e1643223": {
+   "title": "Push-grasping synergy for robotic manipulation integrating attention mechanisms and two-step learning",
+   "tries": 1,
+   "paper": {
+    "doi": "10.1177/17298806261514285",
+    "journal": "International Journal of Advanced Robotic Systems",
+    "authors": [
+     "Zhen Xu",
+     "Shichun Zhou",
+     "Wei Liao"
+    ],
+    "year": 2026,
+    "abstract": "In the task of grasping tightly packed objects, robotic arms often encounter collisions due to limited recognition accuracy and redundant movements, which compromises the efficiency of the operation. To address these issues, we propose a novel push-grasping synergy. This method integrates attention mechanisms and a two-step learning framework to optimize push-grasp actions at multiple levels. Specifically, we introduce spatial and channel attention modules after the feature extraction backbone of a double deep Q-network, which optimizes the generated feature maps and improves the robot’s ability to perceive and accurately localize critical regions for pushing and grasping. Additionally, We employ a two-step learning strategy. First, we evaluate the effectiveness of push actions using Q-value predictions before execution to minimize unnecessary pushes. Second, we reassess grasping actions based on the post-push environmental state to reduce redundant grasps. To further improve task efficiency, we design a new reward function that considers both pushing and grasping impacts, ensuring a more precise evaluation of action effectiveness. Experimental results demonstrate that our method significantly reduces the number of required push-grasp actions in comparison to existing approaches and is highly effective in different test scenarios. Furthermore, real-world evaluations validate the applicability and generalization capabilities of our approach.",
+    "match": 1.0,
+    "is_oa": true,
+    "oa_url": "https://journals.sagepub.com/doi/pdf/10.1177/17298806261514285",
+    "openalex": "done"
+   }
   }
  }
 }
