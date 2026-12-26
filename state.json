@@ -3817,6 +3817,24 @@
     "oa_url": "https://www.mdpi.com/2078-2489/17/5/481/pdf",
     "openalex": "done"
    }
+  },
+  "6b2f49d9b6d25249c57201d9": {
+   "title": "Prediction-frozen external validation of CNN–transformer fusion reveals class-dependent generalization degradation in dermoscopy",
+   "tries": 1,
+   "paper": {
+    "doi": "10.1016/j.array.2026.101478",
+    "journal": "Array",
+    "authors": [
+     "Emad Atef Estambouli",
+     "Muhammad Mazen Almustafa"
+    ],
+    "year": 2027,
+    "abstract": "Background and objective High internal discrimination may not persist on external dermoscopic cohorts. We evaluated decision-level performance, class-dependent changes, and computational cost of frozen CNN–Transformer fusion. Methods Five-fold lesion-disjoint out-of-fold (OOF) analysis included 8,513 HAM10000 images from 6,349 lesions. Five ConvNeXt-S and five DINOv2 ViT-B/14 models were combined using residual-MLP fusion and frozen temperature scaling. Comparators included simpler combinations and a protocol-matched ScNet reimplementation trained under a study-specific recipe. Derm7pt predictions were frozen before label access (987 eligible cases); BCN20000 was previously exposed and evaluated retrospectively (11,977 images). Results HAM OOF macro-F1 was 83.39%, versus 81.90% in a nested meta-level selection-sensitivity analysis. Fusion exceeded ScNet internally by 20.98 percentage points (paired 95% CI 18.76–23.19). Derm7pt macro-F1 was 65.79% (95% CI 60.20–70.61), an observed contrast of −19.87 points (−25.71 to −14.60) against harmonized HAM OOF, a development estimate carrying unquantified selection optimism, and −19.01 against the previously evaluated fixed internal test set. Melanoma recall was 49.21%. Changes in correct classification differed by lesion class (post-exposure prespecified interaction tests, all p<0.001). The proposed system exceeded ScNet on Derm7pt by 13.03 macro-F1 points (7.48–18.61). BCN20000 image-level macro-F1 was 51.75% (48.47–54.59). Simple averaging had higher external macro-F1 point estimates than residual fusion, but paired intervals included zero. The ensemble required 340.76 G MACs per image versus 0.215 G for ScNet. Conclusions Internal fusion benefits were not proportionately retained externally. Class-dependent performance changes, limited melanoma recall, and substantial computational demands warrant protocol-controlled evaluation rather than clinical-readiness claims.",
+    "match": 1.0,
+    "is_oa": true,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S2590005626008015/pdf",
+    "openalex": "done"
+   }
   }
  }
 }
