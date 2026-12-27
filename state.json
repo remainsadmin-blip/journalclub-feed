@@ -3835,6 +3835,24 @@
     "oa_url": "https://www.sciencedirect.com/science/article/pii/S2590005626008015/pdf",
     "openalex": "done"
    }
+  },
+  "6b30b0bddb9f312b4e824aa5": {
+   "title": "Performance Analysis of PMSM Servo-drive with Model Predictive Control Schemes for Moment of Inertia Variations",
+   "tries": 1,
+   "paper": {
+    "doi": "10.2478/pead-2026-0032",
+    "journal": "Power Electronics and Drives",
+    "authors": [
+     "Hubert Lisiński",
+     "Tomasz Tarczewski"
+    ],
+    "year": 2026,
+    "abstract": "Abstract With the continuous development of robotics, specifically regarding walking robots and advanced manipulators, alongside the accelerating electrification of manufacturing plants, the diversity of applications and environments in which servo-drives must operate is expanding significantly. Consequently, this increases the requirements for accurate trajectory tracking and robustness to parameter variations, while maintaining high efficiency characterised by low current and speed ripples. To address these challenges, this paper proposes predictive control solutions for Permanent Magnet Synchronous Motor (PMSM) servo-drives that ensure high-precision position control and robustness to variations in the moment of inertia, and compares their performance with that of the classical cascaded control structure (CCS). The authors implement both a novel full and a hybrid scheme of the fast gradient method model predictive position control (FGM-MPPC) and introduce a novel predictive current control scheme, termed preliminary voltage vector selecting model predictive current control (PVVS-MPCC), which generates candidate voltage vectors via a non-linear function. The investigations were conducted using a variable-frequency sinusoidal reference trajectory under three distinct system inertia values. The research results demonstrate that the application of a hybrid CCS utilising PVVS-MPCC effectively reduces current and speed ripples while enhancing system robustness. Conversely, the implementation of the full FGM-MPPC provides greater robustness and improved trajectory-tracking accuracy at low speeds.",
+    "match": 1.0,
+    "is_oa": true,
+    "oa_url": "https://reference-global.com/download/article/10.2478/pead-2026-0032.pdf",
+    "openalex": "done"
+   }
   }
  }
 }
