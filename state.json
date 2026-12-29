@@ -3853,6 +3853,26 @@
     "oa_url": "https://reference-global.com/download/article/10.2478/pead-2026-0032.pdf",
     "openalex": "done"
    }
+  },
+  "6b31eef66be6108ddf608c7a": {
+   "title": "An interpretable machine learning framework for predicting and managing healthcare worker attrition",
+   "tries": 1,
+   "paper": {
+    "doi": "10.1016/j.health.2026.100514",
+    "journal": "Healthcare Analytics",
+    "authors": [
+     "Abrar Rafid Noor",
+     "Farhan Sharukh Hasan",
+     "Md Shawmoon Azad",
+     "M.R.C. Mahdy"
+    ],
+    "year": 2026,
+    "abstract": "Healthcare worker attrition poses a serious threat to workforce stability, quality of patient care and organizational efficiency. High turnover disrupts service delivery, increases operational costs and contributes to staff burnout. This study introduces the LIME SHAP Counterfactual Explainable Artificial Intelligence framework (LSC-XAI), a novel hybrid explainable artificial intelligence (XAI) system designed to predict and mitigate healthcare worker attrition. The framework integrates Local Interpretable Model-agnostic Explanations (LIME), Shapley Additive Explanations (SHAP) and counterfactual reasoning to identify the key factors influencing attrition and to generate actionable retention strategies. Fourteen ensemble machine learning and deep learning models are evaluated using a comprehensive healthcare employee attrition dataset, with rigorous preprocessing that includes feature selection, distributional transformation and data upsampling to ensure robust and reliable performance. Logistic Regression served as the framework’s base model and achieved the highest mean cross-validated macro-averaged recall among the evaluated models (83.11 ± 1.34%; mean ± standard deviation). Using the LSC-XAI framework, we identify critical drivers of attrition, including job involvement, shift structure, overtime workload and under specific fold thresholds, daily pay rate. The framework also produces frequency-based and interpretable recommendations that support targeted managerial interventions. These model-derived insights provide candidate recommendations for HR review and prospective evaluation, supporting healthcare organizations and policymakers in designing targeted retention strategies under human oversight.",
+    "match": 1.0,
+    "is_oa": true,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S2772442526000687/pdf",
+    "openalex": "done"
+   }
   }
  }
 }
