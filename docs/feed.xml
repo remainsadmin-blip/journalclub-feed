@@ -5,8 +5,17 @@
 <link>https://journalclub.io/episodes</link>
 <description>Papers chosen by Journal Club (journalclub.io), one a day, explained in plain language with links to the original papers. Unofficial feed built from their public episode list.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 21:53:09 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 23:49:38 +0000</lastBuildDate>
 <atom:link href="https://remainsadmin-blip.github.io/journalclub-feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>How token influence decays with causal distance: evidence across autoregressive language models from 14M to 32B parameters</title>
+<link>https://doi.org/10.1088/2632-2153/aebb8c</link>
+<guid isPermaLink="false">journalclub-6b3486ef10690eba7c5274aa</guid>
+<pubDate>Wed, 30 Dec 2026 04:22:07 +0000</pubDate>
+<description>&lt;p&gt;&lt;i&gt;Machine Learning: Science and Technology&lt;/i&gt; · 2026 · Matthias Brändel, Stephan Köhler, Oliver Rheinbach&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1088/2632-2153/aebb8c"&gt;Read the paper&lt;/a&gt; · &lt;a href="https://iopscience.iop.org/article/10.1088/2632-2153/aebb8c/pdf"&gt;Free to read&lt;/a&gt; · &lt;a href="https://journalclub.io/episodes"&gt;Journal Club episode (members)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Original abstract:&lt;/b&gt; How the sensitivity of autoregressive language models to earlier input tokens depends on causal distance remains incompletely understood. Motivated by local-global decompositions in numerical solvers for differential equations, we study the local input-output response of trained autoregressive Transformers. For target position j and causal distance r , we take the Euclidean norm of the gradient of a selected next-token logit with respect to the input embedding at j − r . We aggregate profiles by their median. We consider trained autoregressive transformer language models from the Pythia, Qwen2.5, GPT-Neo, Llama 3.1, Gemma 3, SmolLM2, and Mistral families, spanning 14 million to 32 billion parameters, on Gutenberg text. We assess robustness through dataset, token-order, positional, aggregation, and logit-selection controls, complemented by initialization and architectural comparisons. Over the measured distance range, the median sensitivity profiles of trained Transformers decay slowly and are compactly described by a power-law-with-floor model, G ― ( r ) ≈ γ + β ( r + 1 ) − p , with fitted exponents ranging from approximately 0.57 to 0.9 , mostly between 0.65 and 0.9 . A broken power law sometimes improves the fit, but its breakpoint varies across models and its optimization yields multiple distinct solver endpoints. The profiles are similar for true-token and predicted-token logits. The slow decay is also observed on WikiText-103 and persists under token and sentence…&lt;/p&gt;</description>
+</item>
 <item>
 <title>Extending Taxonomies and Mapping P2P Credit Card Fraud (Carding) Forums on the Dark Web</title>
 <link>https://doi.org/10.3390/info17050469</link>
@@ -1562,15 +1571,6 @@
 <description>&lt;p&gt;&lt;i&gt;Design Science&lt;/i&gt; · 2026 · Judith Sophie van Remmen, David Scherb, Johannes Stauch et al.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://doi.org/10.1017/dsj.2026.10065"&gt;Read the paper&lt;/a&gt; · &lt;a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/EB04B42BD300851A7A73DA37F535E516/S2053470126100651a.pdf/div-class-title-a-modular-framework-for-integrating-gender-specific-requirements-into-product-development-div.pdf"&gt;Free to read&lt;/a&gt; · &lt;a href="https://journalclub.io/episodes"&gt;Journal Club episode (members)&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;Original abstract:&lt;/b&gt; Current engineering design practices often overlook gender-specific needs, leading to usability deficits and safety risks – particularly for women. This paper introduces a modular framework that systematically integrates gender-specific requirements into the entire product development process. Drawing from empirical studies and existing design standards, the framework addresses four core deficits: biased data, inadequate requirement definitions, low awareness of gender sensitivity in engineering and the lack of integration in existing development models. Structured into five modules – ranging from context analysis to implementation – it offers practical tools for capturing physiological and psychosocial gender differences, aligning user requirements with inclusive design solutions and validating outcomes through gender-aware evaluation methods. Designed for compatibility with established frameworks such as VDI 2221 and ISO 9241-210, the framework enables seamless integration into industrial workflows. It supports more equitable, usable and market-relevant products while promoting diversity as a driver of innovation. Future research will focus on empirical validation and digital tool integration to further enhance its industrial applicability.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Leveraging a Passive MRAM Crossbar for Hardware-in-the-Loop and Continual learning</title>
-<link>https://doi.org/10.1109/jxcdc.2026.3702001</link>
-<guid isPermaLink="false">journalclub-6a4ddd484d0417d65ead5b41</guid>
-<pubDate>Wed, 08 Jul 2026 05:16:56 +0000</pubDate>
-<description>&lt;p&gt;&lt;i&gt;IEEE Journal on Exploratory Solid-State Computational Devices and Circuits&lt;/i&gt; · 2026 · M. Drouhin, M. Grelier, M. Deroo et al.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://doi.org/10.1109/jxcdc.2026.3702001"&gt;Read the paper&lt;/a&gt; · &lt;a href="https://doi.org/10.1109/jxcdc.2026.3702001"&gt;Free to read&lt;/a&gt; · &lt;a href="https://journalclub.io/episodes"&gt;Journal Club episode (members)&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Original abstract:&lt;/b&gt; Artificial neural networks have enabled major advances in artificial intelligence, yet their growing computational and energy demands challenge conventional von Neumann architectures due to the costly separation of memory and processing. In-memory computing has emerged as a promising solution, particularly through memristive crossbar arrays capable of performing multiply-and-accumulate operations directly within memory. Among non-volatile memory technologies, magnetic tunnel junctions, the core elements of MRAM, offer high endurance, non-volatility, and CMOS compatibility, making them attractive candidates for neuromorphic systems. In this work, we report inference results on a 15 × 15 MRAM crossbar, benchmarking experimental measurements against numerical simulations. We further demonstrate hardware-in-the-loop inference and experimentally validate metaplasticity mechanisms enabling continual learning on simple tasks. These results highlight the potential of MRAM-based in-memory architectures for adaptive, energy-efficient, and scalable AI hardware.&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
