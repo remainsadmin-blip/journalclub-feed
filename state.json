@@ -3913,6 +3913,25 @@
     "oa_url": "https://iopscience.iop.org/article/10.1088/2632-2153/aebb8c/pdf",
     "openalex": "done"
    }
+  },
+  "6b35fd8c17182eb797c9fcf8": {
+   "title": "Trends in Non-Profit Cybersecurity: Analyzing Three Years of Incident Data from the NPCIR",
+   "tries": 1,
+   "paper": {
+    "doi": "10.3390/info17060601",
+    "journal": "Information",
+    "authors": [
+     "Stanley J. Mierzwa",
+     "Joanna Paliszkiewicz",
+     "Edyta Skarzyńska"
+    ],
+    "year": 2026,
+    "abstract": "This study analyzes cyberattack trends targeting non-profit organizations using longitudinal data collected over a three-year period within the Non-Profit Cybersecurity Incident Repository (NPCIR). Developed through a National Security Agency Center of Academic Excellence in Cyber Defense (NSA CAE-CD) designated center, the NPCIR applies an open-source intelligence (OSINT) methodology to systematically document cybersecurity incidents affecting the global non-profit sector. This study examines attack types, threat actor characteristics, sectoral distribution, and cybersecurity impacts using the Confidentiality–Integrity–Availability (CIA) triad framework. The results indicate that availability-related incidents, particularly ransomware and distributed denial-of-service (DDoS) attacks, constitute the most prevalent threats, while confidentiality breaches remain highly significant due to frequent data exposure incidents. Statistical analyses further demonstrate significant differences between non-profit organizations aligned with DHS CISA critical infrastructure sectors and those operating outside these sectors, especially regarding the prevalence of availability-focused attacks. In addition to its empirical contribution, the NPCIR initiative supports experiential learning opportunities for undergraduate and graduate students in cybersecurity and information technology. The resulting dataset provides actionable cyber threat intelligence for researchers, practitioners, and non-profit leaders seeking to strengthen organizational cybersecurity resilience and awareness.",
+    "match": 1.0,
+    "is_oa": true,
+    "oa_url": "https://www.mdpi.com/2078-2489/17/6/601/pdf?version=1781665882",
+    "openalex": "done"
+   }
   }
  }
 }
