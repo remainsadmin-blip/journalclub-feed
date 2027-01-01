@@ -3932,6 +3932,26 @@
     "oa_url": "https://www.mdpi.com/2078-2489/17/6/601/pdf?version=1781665882",
     "openalex": "done"
    }
+  },
+  "6b375fd678a491eb25fc8a2a": {
+   "title": "An enhanced artificial bee colony algorithm with transfer learning for multi-objective UAV path planning",
+   "tries": 1,
+   "paper": {
+    "doi": "10.1016/j.array.2026.101550",
+    "journal": "Array",
+    "authors": [
+     "Jiahuan He",
+     "Dengfeng Mo",
+     "Hui Li",
+     "Qian Huang"
+    ],
+    "year": 2027,
+    "abstract": "Unmanned aerial vehicles (UAVs) serve military and civilian missions, and the demands on them are rising sharply. Path planning for these missions is multi-objective, because flight efficiency and safety pull in opposite directions. Most existing studies treat it as a shortest-path problem with one or two objectives. This study formulates it as a dynamic multi-objective problem instead. To balance global exploration against local exploitation in static planning, a random-walk strategy is added to a multi-objective artificial bee colony (MOABC) algorithm. For dynamic re-planning, transfer component analysis (TCA) predicts the initial population of a changed environment rather than re-initializing the population at random, while a memory mechanism accumulates solution sets from earlier environments and simulated annealing selects the individual closest to each predicted solution. Across ten static benchmarks, 21 dynamic environments and three simulated planning scenarios, the random-walk MOABC (RMOABC) returns a lower inverted generational distance (IGD) than MOABC on nine of the ten problems. In the dynamic setting, its transfer-learning-assisted version, MSTr-RMOABC (memory mechanism, simulated annealing and transfer), lowers the IGD in all 21 environments and the spacing metric (SP) in 20 of the 21 relative to RMOABC, the random-regeneration baseline. Including the transfer-learning cost, it also re-plans faster with fewer path points in all three scenarios.",
+    "match": 1.0,
+    "is_oa": true,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S2590005626008738/pdf",
+    "openalex": "done"
+   }
   }
  }
 }
